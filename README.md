@@ -1,7 +1,8 @@
 # Gina · Lifecycle CRM Methodology & Brand System
 
 [![Gina Intell](https://img.shields.io/badge/Gina%20Intell-Methodology%20%26%20Brand-78b833?labelColor=262626&style=flat-square)](https://isaacantunesfacha-dev.github.io/gina-crm/en/)
-[![Evaluation Lab](https://img.shields.io/badge/Engineering%20Lab-gina--training--lab-d77757?labelColor=262626&style=flat-square)](https://github.com/Isaac-Antunes/gina-training-lab)
+[![Evaluation Lab](https://img.shields.io/badge/Engineering%20Lab-gina--training--lab-d77757?labelColor=262626&style=flat-square)](https://github.com/isaacantunesfacha-dev/gina-training-lab)
+[![Fail-Closed Gate](https://img.shields.io/badge/Fail--Closed%20RAG-need--to--know-2ea44f?labelColor=262626&style=flat-square)](https://github.com/isaacantunesfacha-dev/need-to-know)
 [![Salesforce Agentforce](https://img.shields.io/badge/Salesforce%20Parity-29%2F29%20%C2%B7%2099%25%20Apex-00a1e0?labelColor=262626&style=flat-square)](#gina-inside-salesforce-agentforce)
 [![Architecture](https://img.shields.io/badge/site-zero--JS%20static%20HTML%2FCSS-6e6e6e?labelColor=262626&style=flat-square)](index.html)
 [![author: Isaac Antunes](https://img.shields.io/badge/author-Isaac%20Antunes-6e6e6e?labelColor=262626&style=flat-square)](https://www.linkedin.com/in/isaacnandes/)
@@ -15,9 +16,12 @@ Gina is a deterministic lifecycle CRM methodology, visual identity system, and h
 <img src="docs/site-home.jpg" width="860" alt="Gina CRM public consultancy showcase homepage">
 
 > [!NOTE]
-> **Two companion repositories:** This repository (`gina-crm`) hosts the zero-JavaScript static consultancy site, the [15-plate Behance brand study](behance/), and the executive methodology overview. For the full TypeScript & Salesforce Apex policy engines, the 47-case adversarial prompt-injection evaluation suite, and the `Gina Intell` 2GP managed package source, see [**`Isaac-Antunes/gina-training-lab`**](https://github.com/Isaac-Antunes/gina-training-lab).
+> **Three-repository ecosystem:**
+> - **`gina-crm` (this repo):** zero-JavaScript static consultancy site, [15-plate Behance brand study](behance/), and methodology overview.
+> - [**`isaacantunesfacha-dev/gina-training-lab`**](https://github.com/isaacantunesfacha-dev/gina-training-lab) *(Chapter 1)*: TypeScript & Salesforce Apex lifecycle policy engines, 47-case adversarial suite, and the `Gina Intell` 2GP managed package.
+> - [**`isaacantunesfacha-dev/need-to-know`**](https://github.com/isaacantunesfacha-dev/need-to-know) *(Chapter 2)*: fail-closed retrieval and governance gate between any CRM and an LLM (live FLS/Sharing checks, no-text index, Mod-11 PII masking, Approval Harness, 326 offline tests, 0 leaked chunks across 36 permission scenarios).
 
-- **Live Links:** [Live Site (EN)](https://isaacantunesfacha-dev.github.io/gina-crm/en/) · [Live Site (PT)](https://isaacantunesfacha-dev.github.io/gina-crm/) · [Brand Case Study (`/case/`)](https://isaacantunesfacha-dev.github.io/gina-crm/case/) · [Behance Gallery](https://www.behance.net/gallery/256578105/Lifecycle-CRM-told-by-Gina) · [Engineering & Evaluation Lab](https://github.com/Isaac-Antunes/gina-training-lab)
+- **Live Links:** [Live Site (EN)](https://isaacantunesfacha-dev.github.io/gina-crm/en/) · [Live Site (PT)](https://isaacantunesfacha-dev.github.io/gina-crm/) · [Brand Case Study (`/case/`)](https://isaacantunesfacha-dev.github.io/gina-crm/case/) · [Behance Gallery](https://www.behance.net/gallery/256578105/Lifecycle-CRM-told-by-Gina) · [Engineering Lab (`gina-training-lab`)](https://github.com/isaacantunesfacha-dev/gina-training-lab) · [Fail-Closed RAG Gate (`need-to-know`)](https://github.com/isaacantunesfacha-dev/need-to-know)
 - **Sections:** [In 30 Seconds](#in-30-seconds) · [Value Architecture](#value-architecture) · [Deterministic Decision Rules](#deterministic-decision-rules) · [What Gina Refuses to Do](#what-gina-refuses-to-do) · [Causal Measurement & Holdouts](#causal-measurement--holdouts) · [Gina Inside Salesforce Agentforce](#gina-inside-salesforce-agentforce) · [Repository Structure](#repository-structure)
 
 ---
@@ -87,7 +91,7 @@ Results only count when compared against a counterfactual baseline:
 
 > **In short:** The store owner asks the Salesforce Agentforce panel *"Who needs attention today?"*. Gina evaluates live org records and explains the decision and mathematical reason for each customer. If action is warranted, Gina creates a Salesforce `Task`. The human owner decides whether and how to reach out.
 
-Gina runs natively inside Salesforce as an **Agentforce Employee Agent** packaged as a 2GP Managed Package (`Gina Intell`, namespace `ginaintell` in [`gina-training-lab`](https://github.com/Isaac-Antunes/gina-training-lab)):
+Gina runs natively inside Salesforce as an **Agentforce Employee Agent** packaged as a 2GP Managed Package (`Gina Intell`, namespace `ginaintell` in [`gina-training-lab`](https://github.com/isaacantunesfacha-dev/gina-training-lab)):
 
 - **Caller-Scoped Permissions (`USER_MODE`):** Rules execute in Apex under the querying user's permissions (`with sharing`, `Security.stripInaccessible`). If a user lacks Field-Level Security (FLS) read access to the consent field, Gina treats consent as absent and suggests zero outreach.
 - **Bounded Write Capability:** The only database write Gina can perform is inserting a single open `Task` for the owner after re-computing the policy server-side.
@@ -100,7 +104,7 @@ Gina runs natively inside Salesforce as an **Agentforce Employee Agent** package
 
 ### How This Was Verified
 
-The Salesforce implementation is backed by **17 automated Apex test methods** across three suites (plus **47 deterministic & security challenges** and **50 Node integration tests** in [`gina-training-lab`](https://github.com/Isaac-Antunes/gina-training-lab)):
+The Salesforce implementation is backed by **17 automated Apex test methods** across three suites (plus **47 deterministic & security challenges** and **50 Node integration tests** in [`gina-training-lab`](https://github.com/isaacantunesfacha-dev/gina-training-lab), and **326 offline adversarial, boundary, and CRM workflow tests** with **0 leaked chunks** in [`need-to-know`](https://github.com/isaacantunesfacha-dev/need-to-know)):
 
 | Apex Suite | Tests | What It Proves |
 |---|---|---|
@@ -130,7 +134,8 @@ All pages in this repository are pure static HTML and CSS—with **zero JavaScri
 **Isaac Antunes** · CRM & Lifecycle Systems
 - **Email:** `iantunessp@gmail.com`
 - **LinkedIn:** [linkedin.com/in/isaacnandes](https://www.linkedin.com/in/isaacnandes/)
-- **Engineering & Evaluation Lab:** [github.com/Isaac-Antunes/gina-training-lab](https://github.com/Isaac-Antunes/gina-training-lab)
+- **Engineering & Evaluation Lab (Chapter 1):** [github.com/isaacantunesfacha-dev/gina-training-lab](https://github.com/isaacantunesfacha-dev/gina-training-lab)
+- **Fail-Closed CRM Retrieval Gate (Chapter 2):** [github.com/isaacantunesfacha-dev/need-to-know](https://github.com/isaacantunesfacha-dev/need-to-know)
 
 ---
 
