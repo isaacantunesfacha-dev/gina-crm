@@ -4,7 +4,8 @@ The complete 15-plate visual identity and UX system for **Gina**, presented in t
 
 - **Behance Gallery:** [Lifecycle CRM told by Gina](https://www.behance.net/gallery/256578105/Lifecycle-CRM-told-by-Gina)
 - **Live Showcase:** [isaacantunesfacha-dev.github.io/gina-crm/en/](https://isaacantunesfacha-dev.github.io/gina-crm/en/)
-- **Engineering & Evaluation Lab:** [github.com/Isaac-Antunes/gina-training-lab](https://github.com/Isaac-Antunes/gina-training-lab)
+- **Engineering & Evaluation Lab:** [github.com/isaacantunesfacha-dev/gina-training-lab](https://github.com/isaacantunesfacha-dev/gina-training-lab)
+- **Fail-Closed CRM Retrieval Gate:** [github.com/isaacantunesfacha-dev/need-to-know](https://github.com/isaacantunesfacha-dev/need-to-know)
 
 > [!NOTE]
 > All store names, customer profiles, and metrics depicted in these interface plates are 100% synthetic.
