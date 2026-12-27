@@ -4,7 +4,7 @@
 [![Evaluation Lab](https://img.shields.io/badge/Engineering%20Lab-gina--training--lab-d77757?labelColor=262626&style=flat-square)](https://github.com/isaacantunesfacha-dev/gina-training-lab)
 [![Salesforce package history](https://img.shields.io/badge/Salesforce-package%200.1.0.1-00a1e0?labelColor=262626&style=flat-square)](#how-this-was-verified)
 [![Architecture](https://img.shields.io/badge/site-zero--JS%20static%20HTML%2FCSS-6e6e6e?labelColor=262626&style=flat-square)](index.html)
-[![author: Isaac Antunes](https://img.shields.io/badge/author-Isaac%20Antunes-6e6e6e?labelColor=262626&style=flat-square)](https://www.linkedin.com/in/isaacnandes/)
+[![author: Isaac Antunes](https://img.shields.io/badge/author-Isaac%20Antunes-6e6e6e?labelColor=262626&style=flat-square)](https://github.com/isaacantunesfacha-dev)
 
 **Your next customer may be someone you have already won.**
 
@@ -128,8 +128,7 @@ All pages in this repository are pure static HTML and CSS—with **zero JavaScri
 ## Contact
 
 **Isaac Antunes** · CRM & Lifecycle Systems
-- **Email:** `iantunessp@gmail.com`
-- **LinkedIn:** [linkedin.com/in/isaacnandes](https://www.linkedin.com/in/isaacnandes/)
+- [GitHub profile](https://github.com/isaacantunesfacha-dev)
 - **Engineering & Evaluation Lab:** [github.com/isaacantunesfacha-dev/gina-training-lab](https://github.com/isaacantunesfacha-dev/gina-training-lab)
 
 ---
