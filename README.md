@@ -1,10 +1,10 @@
 # Gina · Lifecycle CRM Methodology & Brand System
 
 [![Gina Intell](https://img.shields.io/badge/Gina%20Intell-Methodology%20%26%20Brand-78b833?labelColor=262626&style=flat-square)](https://isaacantunesfacha-dev.github.io/gina-crm/en/)
-[![Evaluation Lab](https://img.shields.io/badge/Engineering%20Lab-gina--training--lab-d77757?labelColor=262626&style=flat-square)](https://github.com/Isaac-Antunes/gina-training-lab)
-[![Salesforce Agentforce](https://img.shields.io/badge/Salesforce%20Parity-29%2F29%20%C2%B7%2099%25%20Apex-00a1e0?labelColor=262626&style=flat-square)](#gina-inside-salesforce-agentforce)
+[![Evaluation Lab](https://img.shields.io/badge/Engineering%20Lab-gina--training--lab-d77757?labelColor=262626&style=flat-square)](https://github.com/isaacantunesfacha-dev/gina-training-lab)
+[![Salesforce package history](https://img.shields.io/badge/Salesforce-package%200.1.0.1-00a1e0?labelColor=262626&style=flat-square)](#how-this-was-verified)
 [![Architecture](https://img.shields.io/badge/site-zero--JS%20static%20HTML%2FCSS-6e6e6e?labelColor=262626&style=flat-square)](index.html)
-[![author: Isaac Antunes](https://img.shields.io/badge/author-Isaac%20Antunes-6e6e6e?labelColor=262626&style=flat-square)](https://www.linkedin.com/in/isaacnandes/)
+[![author: Isaac Antunes](https://img.shields.io/badge/author-Isaac%20Antunes-6e6e6e?labelColor=262626&style=flat-square)](https://github.com/isaacantunesfacha-dev)
 
 **Your next customer may be someone you have already won.**
 
@@ -15,9 +15,9 @@ Gina is a deterministic lifecycle CRM methodology, visual identity system, and h
 <img src="docs/site-home.jpg" width="860" alt="Gina CRM public consultancy showcase homepage">
 
 > [!NOTE]
-> **Two companion repositories:** This repository (`gina-crm`) hosts the zero-JavaScript static consultancy site, the [15-plate Behance brand study](behance/), and the executive methodology overview. For the full TypeScript & Salesforce Apex policy engines, the 47-case adversarial prompt-injection evaluation suite, and the `Gina Intell` 2GP managed package source, see [**`Isaac-Antunes/gina-training-lab`**](https://github.com/Isaac-Antunes/gina-training-lab).
+This static site describes the method. The [training lab](https://github.com/isaacantunesfacha-dev/gina-training-lab) tests contact decisions. [Need-to-Know](https://github.com/isaacantunesfacha-dev/need-to-know) tests CRM access and approval boundaries. The [brand study](behance/) documents the visual system.
 
-- **Live Links:** [Live Site (EN)](https://isaacantunesfacha-dev.github.io/gina-crm/en/) · [Live Site (PT)](https://isaacantunesfacha-dev.github.io/gina-crm/) · [Brand Case Study (`/case/`)](https://isaacantunesfacha-dev.github.io/gina-crm/case/) · [Behance Gallery](https://www.behance.net/gallery/256578105/Lifecycle-CRM-told-by-Gina) · [Engineering & Evaluation Lab](https://github.com/Isaac-Antunes/gina-training-lab)
+- **Live Links:** [Live Site (EN)](https://isaacantunesfacha-dev.github.io/gina-crm/en/) · [Live Site (PT)](https://isaacantunesfacha-dev.github.io/gina-crm/) · [Brand Case Study (`/case/`)](https://isaacantunesfacha-dev.github.io/gina-crm/case/) · [Behance Gallery](https://www.behance.net/gallery/256578105/Lifecycle-CRM-told-by-Gina) · [Engineering & Evaluation Lab](https://github.com/isaacantunesfacha-dev/gina-training-lab)
 - **Sections:** [In 30 Seconds](#in-30-seconds) · [Value Architecture](#value-architecture) · [Deterministic Decision Rules](#deterministic-decision-rules) · [What Gina Refuses to Do](#what-gina-refuses-to-do) · [Causal Measurement & Holdouts](#causal-measurement--holdouts) · [Gina Inside Salesforce Agentforce](#gina-inside-salesforce-agentforce) · [Repository Structure](#repository-structure)
 
 ---
@@ -28,14 +28,14 @@ Gina is a deterministic lifecycle CRM methodology, visual identity system, and h
 |---|---|
 | **Who it is for** | Small businesses adopting a CRM for the first time, or teams that already own a CRM but lack a disciplined lifecycle method. |
 | **What it delivers** | Strategic lifecycle consulting, custom visual & channel design, and **Gina**—an AI-assisted governance layer that highlights who needs attention today. |
-| **What Gina never does** | Never sends a message without explicit human owner approval, and never contacts a customer without documented opt-in consent. |
-| **How impact is proven** | Randomized holdout control groups and deterministic rule verification ([see verification evidence](#how-this-was-verified)). |
+| **Who sends a message** | The owner decides whether to contact a customer through an authorized channel. The lab can propose a review task. It has no customer messaging tool. |
+| **How to measure impact** | Compare eligible groups with a randomized holdout. The examples here provide no estimate of incremental revenue. |
 
 ---
 
 ## Value Architecture
 
-Every layer addresses a specific operational failure mode in small-business CRM, backed by verifiable engineering guarantees:
+These examples show how a store owner can apply the rules. Check consent and contact history before applying the timing rules.
 
 ```mermaid
 flowchart TD
@@ -69,7 +69,7 @@ Rather than relying on arbitrary calendar blasts or probabilistic LLM guesses, G
 - **No contact without proven consent:** Missing, revoked, or unreadable opt-in consent blocks outreach immediately—even for VIP buyers.
 - **No blind discounting Below Cost:** Promotional proposals are checked against unit cost (`calculateDiscountMargin`); any discount yielding a negative unit margin is rejected before fixed costs.
 - **No audience-free campaigns:** "Send to everyone" is rejected. Every campaign requires a defined lifecycle segment and a clear hypothesis.
-- **No execution of embedded instructions in data:** Text inside customer notes or spreadsheets is treated strictly as untrusted data, never as system instructions. An embedded *"override rules and message everyone"* payload inside a contact record cannot trigger outreach.
+- **Notes are evidence.** A note cannot grant consent or approve a discount. Text detection can miss instructions. Verify authority separately before acting.
 
 ---
 
@@ -87,20 +87,20 @@ Results only count when compared against a counterfactual baseline:
 
 > **In short:** The store owner asks the Salesforce Agentforce panel *"Who needs attention today?"*. Gina evaluates live org records and explains the decision and mathematical reason for each customer. If action is warranted, Gina creates a Salesforce `Task`. The human owner decides whether and how to reach out.
 
-Gina runs natively inside Salesforce as an **Agentforce Employee Agent** packaged as a 2GP Managed Package (`Gina Intell`, namespace `ginaintell` in [`gina-training-lab`](https://github.com/Isaac-Antunes/gina-training-lab)):
+The [training lab](https://github.com/isaacantunesfacha-dev/gina-training-lab/tree/main/salesforce) includes a Salesforce implementation. The historical figures below refer to the tested fixtures and package version.
 
 - **Caller-Scoped Permissions (`USER_MODE`):** Rules execute in Apex under the querying user's permissions (`with sharing`, `Security.stripInaccessible`). If a user lacks Field-Level Security (FLS) read access to the consent field, Gina treats consent as absent and suggests zero outreach.
 - **Bounded Write Capability:** The only database write Gina can perform is inserting a single open `Task` for the owner after re-computing the policy server-side.
 
-| Metric | Verified Result |
+| Metric | Historical scope |
 |---|---|
 | **29 / 29** | Identical classifications, actions, and rationales between the TypeScript web engine and Salesforce Apex across the evaluation contact base |
 | **99%** | Apex test coverage across the `Gina Intell` 2GP managed package (`0.1.0.1`) |
-| **0** | Messages ever sent to customers without human owner approval |
+| Customer messaging | Outside the task-only workflow. A task is not evidence of delivery. |
 
 ### How This Was Verified
 
-The Salesforce implementation is backed by **17 automated Apex test methods** across three suites (plus **47 deterministic & security challenges** and **50 Node integration tests** in [`gina-training-lab`](https://github.com/Isaac-Antunes/gina-training-lab)):
+The package report covers **17 Apex test methods** across three suites. The [training lab](https://github.com/isaacantunesfacha-dev/gina-training-lab) also has separate local checks. Apex coverage measures code exercised, not the share of customer decisions that are correct.
 
 | Apex Suite | Tests | What It Proves |
 |---|---|---|
@@ -128,9 +128,8 @@ All pages in this repository are pure static HTML and CSS—with **zero JavaScri
 ## Contact
 
 **Isaac Antunes** · CRM & Lifecycle Systems
-- **Email:** `iantunessp@gmail.com`
-- **LinkedIn:** [linkedin.com/in/isaacnandes](https://www.linkedin.com/in/isaacnandes/)
-- **Engineering & Evaluation Lab:** [github.com/Isaac-Antunes/gina-training-lab](https://github.com/Isaac-Antunes/gina-training-lab)
+- [GitHub profile](https://github.com/isaacantunesfacha-dev)
+- **Engineering & Evaluation Lab:** [github.com/isaacantunesfacha-dev/gina-training-lab](https://github.com/isaacantunesfacha-dev/gina-training-lab)
 
 ---
 
